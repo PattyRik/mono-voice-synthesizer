@@ -1,6 +1,6 @@
 LTspice 26.0.1 for Windows
-Circuit: Z:\home\pmyers\Documents\Projects\mono-voice-synthesizer\VCO\Sawtooth_Oscillator.net
-Start Time: Sun Nov  8 14:48:39 2026
+Circuit: C:\users\pmyers\Documents\Projects\mono-voice-synthesizer\VCO\Sawtooth_Oscillator.net
+Start Time: Wed Nov 25 13:01:16 2026
 solver = Normal
 Maximum thread count: 16
 tnom = 27
@@ -22,10 +22,10 @@ Could not converge to DC with sources off!
 Starting source stepping with srcstepmethod=0, level 2
 Could not converge to DC with sources off!
 Pseudo transient terminated at 100 s, solution accepted ready or not!
-Total elapsed time: 30.014 seconds.
+Total elapsed time: 29.632 seconds.
 
 Files loaded:
-Z:\home\pmyers\Documents\Projects\mono-voice-synthesizer\VCO\Sawtooth_Oscillator.net
+C:\users\pmyers\Documents\Projects\mono-voice-synthesizer\VCO\Sawtooth_Oscillator.net
 C:\users\pmyers\AppData\Local\LTspice\lib\cmp\standard.dio
 C:\users\pmyers\AppData\Local\LTspice\lib\cmp\standard.mos
 C:\users\pmyers\AppData\Local\LTspice\lib\sub\opamp.sub
